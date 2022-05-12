@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
 	お客様->>Emetals:注文（入金済み）
 	par 商品１
@@ -28,3 +29,4 @@ sequenceDiagram
 		Emetals->>お客様: 請求
 		お客様->>Emetals: 入金
 	end
+```
